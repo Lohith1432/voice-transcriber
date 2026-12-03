@@ -1,0 +1,15 @@
+# Virtual env and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+# Downloaded Whisper models (large — not source)
+models/
+# User data — audio in, transcripts out (keep the folders, not their contents)
+input/*
+transcripts/*
+!input/.gitkeep
+!transcripts/.gitkeep
+# OS cruft
+.DS_Store
+Thumbs.db
